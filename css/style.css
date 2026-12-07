@@ -245,7 +245,7 @@ button {
     display: grid;
     grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
     align-items: center;
-    gap: 0%;
+    gap: -15%;
 }
 
 .hero-content {
@@ -263,7 +263,7 @@ button {
 }
 
 .pill-button {
-    min-width: 116px;
+    min-width: 220px;
     min-height: 30px;
     padding: 6px 18px;
     display: inline-flex;
@@ -271,7 +271,7 @@ button {
     align-items: center;
     border-radius: 999px;
     font-family: var(--font-label);
-    font-size: 11px;
+    font-size: 15px;
     text-align: center;
     transition: transform var(--transition), background-color var(--transition), color var(--transition);
 }
@@ -296,7 +296,7 @@ button {
 }
 
 .review-image {
-    width: min(145px, 48%);
+    width: min(300px, 60%);
     margin-bottom: 10px;
 }
 
@@ -317,10 +317,10 @@ button {
 }
 
 .hero-points {
-    padding-left: 18px;
+    padding-left: 20px;
     color: var(--color-text);
     font-family: var(--font-label);
-    font-size: 12px;
+    font-size: 18px;
     line-height: 1.55;
 }
 
@@ -337,7 +337,7 @@ button {
 }
 
 .hero-image img {
-    width: 100%;
+    width: 130%;
     max-height: 510px;
     object-fit: contain;
     object-position: center;
@@ -350,7 +350,7 @@ button {
     margin: 12px auto 28px;
     padding: 24px 0;
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 16px;
     border-top: 1px solid rgba(183, 240, 11, 0.28);
     border-bottom: 1px solid rgba(183, 240, 11, 0.28);
@@ -362,13 +362,13 @@ button {
 }
 
 .feature-icon {
-    width: 34px;
-    height: 34px;
+    width: 150px;
+    height: 150px;
     margin: 0 auto 8px;
     display: grid;
     place-items: center;
     color: var(--color-lime);
-    font-size: 25px;
+    font-size: 50px;
 }
 
 .feature-item h2 {
