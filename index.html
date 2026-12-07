@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="PULSE ATHLETICS – Fremskridt. Du kan se.">
+
+    <title>PULSE ATHLETICS</title>
+
+    <!-- Brand fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Metrophobic&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/css.css">
+
+    <!-- JavaScript -->
+    <script src="js/js.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <aside class="announcement-bar">
+        <p>
+            SE VORES JULEUDSALG! FORLÆNGET RETUR –
+            RETURNÉR INDTIL 31.01.2027!
+        </p>
+    </aside>
+
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="navbar" aria-label="Hovednavigation">
+
+            <!-- Left navigation icons -->
+            <section class="nav-left">
+
+                <button class="icon-button menu-button"
+                        type="button"
+                        aria-label="Åbn menu"
+                        aria-expanded="false"
+                        aria-controls="navigation-menu">
+
+                    <img src="billeder/menuicon.svg" alt="">
+                </button>
+
+                <button class="icon-button search-button"
+                        type="button"
+                        aria-label="Åbn søgning"
+                        aria-expanded="false"
+                        aria-controls="search-panel">
+
+                    <span aria-hidden="true">⌕</span>
+                </button>
+
+            </section>
+
+
+            <!-- Logo -->
+            <a href="index.html" class="logo"
+               aria-label="PULSE ATHLETICS forside">
+
+                <img src="billeder/logo.svg" alt="PULSE ATHLETICS">
+            </a>
+
+
+            <!-- Right navigation icons -->
+            <section class="nav-right">
+
+                <a href="#account" class="icon-link"
+                   aria-label="Min konto">
+
+                    <img src="billeder/usericon.svg" alt="">
+                </a>
+
+                <a href="#cart" class="icon-link"
+                   aria-label="Indkøbskurv">
+
+                    <img src="billeder/carticon.svg" alt="">
+                </a>
+
+            </section>
+
+        </nav>
+
+
+        <!-- SEARCH PANEL -->
+        <form class="search-panel" id="search-panel" hidden>
+
+            <label for="search-input" class="visually-hidden">
+                Søg på hjemmesiden
+            </label>
+
+            <input type="search"
+                   id="search-input"
+                   placeholder="Søg...">
+
+            <button type="submit">Søg</button>
+
+            <p class="search-message" aria-live="polite"></p>
+
+        </form>
+
+
+        <!-- BURGER MENU -->
+        <nav class="menu-panel"
+             id="navigation-menu"
+             aria-label="Ekstra navigation"
+             hidden>
+
+            <a href="#products">SMARTWATCHES</a>
+            <a href="#features">FUNKTIONER</a>
+            <a href="#product-information">OM PULSE</a>
+            <a href="#newsletter">KONTAKT</a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" aria-labelledby="hero-title">
+
+
+            <!-- Hero text -->
+            <article class="hero-content">
+
+                <!-- CTA BUTTONS -->
+                <nav class="hero-buttons" aria-label="Produktnavigation">
+
+                    <a href="#products" class="image-button">
+                        <img src="billeder/købknap.svg"
+                             alt="Køb nu">
+                    </a>
+
+                    <a href="#features" class="image-button">
+                        <img src="billeder/læsknap.svg"
+                             alt="Læs mere">
+                    </a>
+
+                </nav>
+
+
+                <!-- Reviews -->
+                <figure class="review-image">
+
+                    <img src="billeder/Rewievs.png"
+                         alt="Kundeanmeldelser">
+
+                </figure>
+
+
+                <!-- Main headline -->
+                <h1 id="hero-title">
+                    FREMSKRIDT. DU KAN SE.
+                </h1>
+
+
+                <p class="hero-description">
+                    Skabt til dig, der vil mere.
+                    Følg din udvikling med et smartwatch,
+                    der hjælper dig med at forstå din
+                    træning og restitution.
+                </p>
+
+
+                <!-- Hero feature list -->
+                <ul class="hero-points">
+
+                    <li>Pulse</li>
+                    <li>Training</li>
+                    <li>Restitution</li>
+                    <li>Design</li>
+                    <li>Battery</li>
+                    <li>Motivation</li>
+                    <li>Vandtæthed</li>
+
+                </ul>
+
+            </article>
+
+
+            <!-- Athletes image -->
+            <figure class="hero-image">
+
+                <img src="billeder/athlets.svg"
+                     alt="Atleter med PULSE smartwatches">
+
+            </figure>
+
+        </section>
+
+
+
+        <!-- FEATURES SECTION -->
+        <section class="features"
+                 id="features"
+                 aria-label="PULSE funktioner">
+
+
+            <article class="feature-item">
+
+                <span class="feature-icon" aria-hidden="true">◎</span>
+
+                <h2>TRACKING</h2>
+
+                <p>Følg din udvikling</p>
+
+            </article>
+
+
+            <article class="feature-item">
+
+                <span class="feature-icon" aria-hidden="true">◷</span>
+
+                <h2>BATTERI</h2>
+
+                <p>Mere tid til træning</p>
+
+            </article>
+
+
+            <article class="feature-item">
+
+                <span class="feature-icon" aria-hidden="true">♡</span>
+
+                <h2>RESTitution</h2>
+
+                <p>Forstå din restitution</p>
+
+            </article>
+
+
+            <article class="feature-item">
+
+                <span class="feature-icon" aria-hidden="true">✦</span>
+
+                <h2>DESIGN</h2>
+
+                <p>Skabt til hverdagen</p>
+
+            </article>
+
+
+            <article class="feature-item">
+
+                <span class="feature-icon" aria-hidden="true">◈</span>
+
+                <h2>VANDTÆT</h2>
+
+                <p>Klar til aktivitet</p>
+
+            </article>
+
+        </section>
+
+
+
+        <!-- PRODUCT COLLECTION -->
+        <section class="products"
+                 id="products"
+                 aria-labelledby="products-title">
+
+
+            <header class="products-header">
+
+                <h2 id="products-title">
+                    FIND DIN PULSE
+                </h2>
+
+            </header>
+
+
+            <!-- Product names -->
+            <section class="product-names">
+
+                <article class="product-name">
+                    <h3>Graphite Black</h3>
+                </article>
+
+                <article class="product-name">
+                    <h3>Titanium Grey</h3>
+                </article>
+
+                <article class="product-name">
+                    <h3>Forest Green</h3>
+                </article>
+
+            </section>
+
+
+            <!-- Three watches in one image -->
+            <figure class="product-image">
+
+                <img src="billeder/urfarver.png"
+                     alt="PULSE smartwatches in Graphite Black, Titanium Grey and Forest Green">
+
+            </figure>
+
+
+            <nav class="product-action" aria-label="Køb smartwatch">
+
+                <a href="#newsletter" class="image-button">
+                    <img src="billeder/købknap.svg"
+                         alt="Køb PULSE">
+                </a>
+
+            </nav>
+
+        </section>
+
+
+
+        <!-- PRODUCT INFORMATION -->
+        <section class="product-information"
+                 id="product-information"
+                 aria-label="Produktinformation">
+
+
+            <ul>
+
+                <li>
+                    <strong>Pulse:</strong>
+                    Følg dine fremskridt og dine daglige aktiviteter.
+                </li>
+
+                <li>
+                    <strong>Training:</strong>
+                    Analysér din træning, belastning og intensitet.
+                </li>
+
+                <li>
+                    <strong>Restitution:</strong>
+                    Få bedre forståelse for din hvile.
+                </li>
+
+                <li>
+                    <strong>Design:</strong>
+                    Stilrent og funktionelt design.
+                </li>
+
+                <li>
+                    <strong>Battery:</strong>
+                    Lang batterilevetid til en aktiv hverdag.
+                </li>
+
+                <li>
+                    <strong>Motivation:</strong>
+                    Hold motivationen og nå dine mål.
+                </li>
+
+                <li>
+                    <strong>Vandtæthed:</strong>
+                    Klar til sved, regn og svømning.
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer" id="newsletter">
+
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter">
+
+            <h2>Tilmeld dig vores nyhedsbrev</h2>
+
+
+            <form class="newsletter-form">
+
+                <label for="newsletter-email"
+                       class="visually-hidden">
+                    Din e-mailadresse
+                </label>
+
+                <input type="email"
+                       id="newsletter-email"
+                       name="email"
+                       placeholder="E-mail"
+                       autocomplete="email"
+                       required>
+
+                <button type="submit"
+                        aria-label="Tilmeld nyhedsbrev">
+
+                    Tilmeld
+
+                </button>
+
+                <p class="form-message"
+                   aria-live="polite">
+                </p>
+
+            </form>
+
+        </section>
+
+
+
+        <!-- SOCIAL MEDIA -->
+        <nav class="social-section"
+             aria-label="Sociale medier">
+
+            <h2>Find os på</h2>
+
+
+            <ul class="social-icons">
+
+                <li>
+                    <a href="#instagram"
+                       aria-label="Instagram">
+
+                        <img src="billeder/instaicon.svg"
+                             alt="">
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#facebook"
+                       aria-label="Facebook">
+
+                        <img src="billeder/facebookicon.svg"
+                             alt="">
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#x"
+                       aria-label="X">
+
+                        <img src="billeder/xicon.svg"
+                             alt="">
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </footer>
+
+</body>
+</html>
