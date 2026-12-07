@@ -31,11 +31,11 @@
             <div class="nav-left">
                 <button class="icon-button menu-button" type="button"
                     aria-label="Åbn menu" aria-expanded="false" aria-controls="navigation-menu">
-                    <img src="billeder/menuicon.svg" alt="">
+                    <img src="billeder/menuicon.svg" alt="Menu">
                 </button>
                 <button class="icon-button search-button" type="button"
                     aria-label="Åbn søgning" aria-expanded="false" aria-controls="search-panel">
-                    <span aria-hidden="true">⌕</span>
+                     <img src="billeder/søgicon.svg" alt="Søg">
                 </button>
             </div>
 
@@ -46,10 +46,10 @@
             <div class="nav-right">
                 <!-- Replace these placeholder destinations when account/cart pages exist. -->
                 <a class="icon-link" href="#account" aria-label="Min konto">
-                    <img src="billeder/usericon.svg" alt="">
+                    <img src="billeder/usericon.svg" alt="Brugerkonto">
                 </a>
                 <a class="icon-link" href="#cart" aria-label="Indkøbskurv">
-                    <img src="billeder/carticon.svg" alt="">
+                    <img src="billeder/carticon.svg" alt="Indkøbskurv">
                 </a>
             </div>
         </nav>
@@ -76,7 +76,7 @@
         <section class="hero" aria-labelledby="hero-title">
             <div class="hero-content">
                 <nav class="hero-buttons" aria-label="Genveje">
-                    <a class="pill-button pill-button-blue" href="#products">KØB NU</a>
+                    <a class="pill-button pill-button-blue" href="#products">KØB NU 1299,-</a>
                     <a class="pill-button pill-button-outline" href="#features">LÆS MERE</a>
                 </nav>
 
@@ -91,12 +91,12 @@
                 </p>
 
                 <ul class="hero-points" aria-label="Produktets fokusområder">
-                    <li>Tracking</li>
-                    <li>Training</li>
+                    <li>Pulse</li>
+                    <li>Træning</li>
                     <li>Restitution</li>
                     <li>Design</li>
                     <li>Batteri</li>
-                    <li>Motivation</li>
+                    <li>Titanium urkasse</li>
                     <li>Vandtæthed</li>
                 </ul>
             </div>
@@ -107,33 +107,97 @@
         </section>
 
         <!-- 04. FEATURES: five short benefits, each grouped in an article. -->
-        <section class="features" id="features" aria-label="PULSE funktioner">
-            <article class="feature-item">
-                <span class="feature-icon" aria-hidden="true">◎</span>
-                <h2>TRACKING</h2>
-                <p>Følg din udvikling</p>
-            </article>
-            <article class="feature-item">
-                <span class="feature-icon" aria-hidden="true">◷</span>
-                <h2>BATTERI</h2>
-                <p>Mere tid til træning</p>
-            </article>
-            <article class="feature-item">
-                <span class="feature-icon" aria-hidden="true">♡</span>
-                <h2>RESTITUTION</h2>
-                <p>Forstå din restitution</p>
-            </article>
-            <article class="feature-item">
-                <span class="feature-icon" aria-hidden="true">✦</span>
-                <h2>DESIGN</h2>
-                <p>Skabt til hverdagen</p>
-            </article>
-            <article class="feature-item">
-                <span class="feature-icon" aria-hidden="true">◈</span>
-                <h2>VANDTÆT</h2>
-                <p>Klar til aktivitet</p>
-            </article>
-        </section>
+       
+<section class="features" id="features"
+         aria-label="PULSE funktioner">
+
+    <!-- FEATURE 1: TRACKING -->
+
+    <article class="feature-item">
+
+        <img
+            class="feature-icon"
+            src="billeder/kort1.png"
+            alt="Tracking"
+            aria-hidden="true">
+
+    
+
+    </article>
+
+
+    <!-- FEATURE 2: BATTERI -->
+
+    <article class="feature-item">
+
+        <img
+            class="feature-icon"
+            src="billeder/kort2.png"
+            alt="Batteri"
+            aria-hidden="true">
+
+    
+
+    </article>
+
+
+    <!-- FEATURE 3: RESTITUTION -->
+
+    <article class="feature-item">
+
+        <img
+            class="feature-icon"
+            src="billeder/kort3.png"
+            alt="RESTITUTION"
+            aria-hidden="true">
+
+
+    </article>
+
+
+    <!-- FEATURE 4: DESIGN -->
+
+    <article class="feature-item">
+
+        <img
+            class="feature-icon"
+            src="billeder/kort4.png"
+            alt="Design"
+            aria-hidden="true">
+
+
+    </article>
+
+
+    <!-- FEATURE 5: VANDTÆT -->
+
+    <article class="feature-item">
+
+        <img
+            class="feature-icon"
+            src="billeder/kort5.png"
+            alt="Vandtæthed"
+            aria-hidden="true">
+
+
+    </article>
+
+<!-- FEATURE 6: Titanium urkasse -->
+
+    <article class="feature-item">
+
+        <img
+            class="feature-icon"
+            src="billeder/kort6.png"
+            alt="Titanium urkasse"
+            aria-hidden="true">
+
+     
+
+    </article>
+
+</section>
+
 
         <!-- 05. PRODUCTS: keep the original combined image because separate watch exports were not supplied. -->
         <section class="products" id="products" aria-labelledby="products-title">
@@ -150,7 +214,6 @@
                     alt="Tre PULSE smartwatches i farverne Graphite Black, Titanium Grey og Forest Green"
                     width="956" height="556" loading="lazy">
             </figure>
-            <p class="product-note">Vælg det design, der passer til din hverdag.</p>
         </section>
 
         <!-- 06. PRODUCT INFORMATION: one list avoids repeating the same benefits in separate cards. -->
@@ -189,9 +252,9 @@
                 <h2>Find os på</h2>
                 <ul class="social-icons">
                     <!-- Replace # with the real profile links before publishing. -->
-                    <li><a href="#" aria-label="Instagram – tilføj profil-link"><img src="billeder/instaicon.svg" alt=""></a></li>
-                    <li><a href="#" aria-label="Facebook – tilføj profil-link"><img src="billeder/facebookicon.svg" alt=""></a></li>
-                    <li><a href="#" aria-label="X – tilføj profil-link"><img src="billeder/xicon.svg" alt=""></a></li>
+                    <li><a href="#" aria-label="Instagram – tilføj profil-link"><img src="billeder/instaicon.svg" alt="Instagram"></a></li>
+                    <li><a href="#" aria-label="Facebook – tilføj profil-link"><img src="billeder/facebookicon.svg" alt="Facebook"></a></li>
+                    <li><a href="#" aria-label="X – tilføj profil-link"><img src="billeder/xicon.svg" alt="X"></a></li>
                 </ul>
             </nav>
         </div>
