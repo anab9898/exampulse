@@ -190,7 +190,8 @@ fields and links remain usable.
 If you want the footer to open only when the mouse hovers over it, you
 can remove the footer button's event listener. However, keeping the
 button is recommended for accessibility and mobile use.
-6. JavaScript concepts in simple language
+
+       JavaScript concepts in simple language
 - const name = ... creates a variable that cannot be reassigned.
 - document.querySelector(".class") finds the first element matching
   a CSS selector. A dot selects a class, while a hash selects an ID.
